@@ -21,7 +21,9 @@ async function apiRequest(action, data) {
   try {
     result = await response.json();
   } catch (error) {
-    throw new Error("Respons server tidak valid. Pastikan web dibuka melalui XAMPP.");
+    throw new Error(
+      `Server mengembalikan respons bukan JSON (HTTP ${response.status}). Pastikan API PHP tersedia di hosting.`,
+    );
   }
   if (!response.ok) throw new Error(result.error || "Permintaan gagal.");
   return result;

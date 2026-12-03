@@ -78,7 +78,7 @@ CREATE TABLE IF NOT EXISTS settings (
 INSERT IGNORE INTO users (username, password_hash, name, wa, role)
 VALUES (
   'admin',
-  '$2y$10$WKAGFo/8GodUS0nuvdKf6.D3rSZL.zAsqKYdOkmAdVlK6DMShFtEO',
+  '$2y$10$uqlR4qRRic4mw/MmRVJUJOAcfr9NYkxbb3n1MrZfAIXgf1bdC6oTC',
   'Admin Risol Yummy',
   '',
   'admin'
